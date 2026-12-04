@@ -4,7 +4,7 @@ An interactive, single-page learning platform built from the **Keystone Edutech*
 
 It turns the PDF outline into a study app: a full syllabus, dependency graphs (“lineage”), a week-by-week roadmap, capstone and mock-exam tracking, and progress analytics — all in **one HTML file** that runs in any browser, with no server, login or installation.
 
-**Live site:** https://sang-22.github.io/databricks-course/ <!-- update this link if you use a different repository name -->
+**Live site:** https://sang-22.github.io/databricks-de-genai-course/ <!-- update this link if you use a different repository name -->
 
 ![Home page](docs/screenshots/02-overview.png)
 
